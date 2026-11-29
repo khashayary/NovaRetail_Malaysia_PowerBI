@@ -1,0 +1,3 @@
+# Stage 1: Data Import
+
+Download the three workbooks from [data](../data/). In Power BI Desktop select Get Data > Excel Workbook, select Sales, Products, Stores and Customers from their respective files, and choose Transform Data. Name the queries exactly as the worksheets. In Power Query select Manage Parameters > New Parameter, name it DataFolder, type Text, and enter the absolute path to the local data folder without a trailing backslash. For each source use Excel.Workbook(File.Contents(DataFolder & "\filename.xlsx"), null, true), replacing filename.xlsx with its actual workbook name. Select the sheet and promote headers. Save the report as NovaRetail_Malaysia_PowerBI.pbix. On another computer change DataFolder before refreshing.
