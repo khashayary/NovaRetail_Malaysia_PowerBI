@@ -19,7 +19,7 @@
 
 **Developed by Khashayar Yazdani, MCT**
 
-[LinkedIn](https://www.linkedin.com/in/khashayary/) | [YouTube](https://www.youtube.com/@KAYPOWERHUB) | [GitHub](https://github.com/khashayaryazdani)
+[LinkedIn](https://www.linkedin.com/in/khashayary/) | [YouTube](https://www.youtube.com/@KAYPOWERHUB) | [GitHub](https://github.com/khashayary)
 
 </div>
 
@@ -204,7 +204,7 @@ Through KAYPOWERHUB, this initiative aims to make practical analytics knowledge 
 
 * LinkedIn: https://www.linkedin.com/in/khashayary/
 * YouTube: https://www.youtube.com/@KAYPOWERHUB
-* GitHub: https://github.com/khashayaryazdani
+* GitHub: https://github.com/khashayary
 
 ## 13. License and Disclaimer
 
