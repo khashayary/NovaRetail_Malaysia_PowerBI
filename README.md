@@ -145,12 +145,26 @@ Analyzes store performance, regional sales patterns, customer segments and purch
 
 Dashboard preview images will be added following project completion.
 
+## Project Documentation and Learning Resources
+
+The following documents provide a structured learning experience for completing the NovaRetail Malaysia Power BI project.
+
+| Document | Description |
+| --- | --- |
+| [01. Business Scenario](documentation/01_Business_Scenario.md) | Company background and business challenges |
+| [02. Data Dictionary](documentation/02_Data_Dictionary.md) | Source tables, columns and data types |
+| [03. Business Requirements](documentation/03_Business_Requirements.md) | KPIs, dashboard requirements and validation benchmarks |
+| [04. Project Workflow](documentation/04_Project_Workflow.md) | Complete seven stage development process |
+| [05. Learner Activity](documentation/05_Learner_Activity.md) | Practical independent learning activity |
+
+These resources are freely available to the Power BI community.
+
 ## 8. Project Resources
 
 | Resource | Availability |
 | --- | --- |
 | [Original Datasets](data/) | Available |
-| [Project Documentation](documentation/) | In development |
+| [Project Documentation](documentation/) | Available |
 | [Power BI Report](powerbi/) | In development |
 | [Dashboard Previews](images/) | In development |
 | [Video Tutorial](videos/) | Coming soon |
