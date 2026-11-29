@@ -1,15 +1,229 @@
-# NovaRetail Malaysia Source Data
+ <div align="center">
 
-This folder contains the original Excel datasets used in the NovaRetail Malaysia Power BI learning project.
+<img src="images/NovaRetail_Logo.png" width="240" alt="NovaRetail Malaysia Logo">
 
-## Source Files
+# NovaRetail Malaysia
 
-1. 01_NovaRetail_Sales.xlsx
-2. 02_NovaRetail_MasterData.xlsx
-3. 03_NovaRetail_Customers.xlsx
+## Complete Power BI Business Intelligence Project
 
-The Sales worksheet intentionally contains data quality issues for Power Query training.
+### From Raw Data to Actionable Business Insights
 
-All datasets are intended for educational and demonstration purposes using a fictional retail business.
+**KAYPOWERHUB | Power BI Community Projects | Project 01**
 
-Please retain the original files and perform all data transformations within Power BI.
+![Power BI](https://img.shields.io/badge/Microsoft-Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Preparation-217346)
+![DAX](https://img.shields.io/badge/DAX-Data%20Analytics-0078D4)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-blue)
+![Access](https://img.shields.io/badge/Access-Free-brightgreen)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
+**Developed by Khashayar Yazdani, MCT**
+
+[LinkedIn](https://www.linkedin.com/in/khashayary/) | [YouTube](https://www.youtube.com/@KAYPOWERHUB) | [GitHub](https://github.com/khashayaryazdani)
+
+</div>
+
+## 1. Project Overview
+
+NovaRetail Malaysia is a comprehensive, practical Microsoft Power BI learning project designed to help students, business professionals, data analysts and aspiring business intelligence practitioners develop their analytical and reporting skills.
+
+The project demonstrates the complete business intelligence development process, from importing and cleaning raw Excel data to developing interactive dashboards and delivering meaningful business insights.
+
+This project is freely shared with the Power BI community as an educational and practical learning resource.
+
+## 2. Business Scenario
+
+NovaRetail Malaysia is a fictional retail company operating through multiple stores and sales channels in Malaysia.
+
+The company maintains sales transactions, product information, store details and customer records across separate Excel workbooks.
+
+Management requires an integrated business intelligence solution to monitor sales performance, profitability, product performance, regional trends and customer purchasing behavior.
+
+As a Business Intelligence Analyst, your responsibility is to transform the available raw data into a reliable, interactive and professionally designed Power BI reporting solution.
+
+## 3. Learning Objectives
+
+By completing this project, learners will develop practical skills in:
+
+* Importing data from multiple Excel workbooks
+* Identifying and resolving data quality issues
+* Transforming data using Power Query
+* Developing relationships between multiple tables
+* Understanding fact and dimension tables
+* Creating business calculations using DAX
+* Developing interactive analytical dashboards
+* Configuring filters, slicers and visual interactions
+* Creating professional report page navigation
+* Testing and validating business intelligence reports
+
+## 4. Tools and Technologies
+
+| Technology | Purpose |
+| --- | --- |
+| Microsoft Power BI Desktop | Business intelligence report development |
+| Microsoft Excel | Source datasets |
+| Power Query | Data cleaning and transformation |
+| DAX | Business calculations and analytical measures |
+| GitHub | Project documentation and resource sharing |
+| YouTube | Complete practical video tutorial |
+
+## 5. Project Datasets
+
+The project contains three Excel workbooks and four source tables.
+
+| File | Tables | Purpose |
+| --- | --- | --- |
+| [Sales](data/01_NovaRetail_Sales.xlsx) | Sales | Transaction records |
+| [Master Data](data/02_NovaRetail_MasterData.xlsx) | Products and Stores | Product and store information |
+| [Customers](data/03_NovaRetail_Customers.xlsx) | Customers | Customer information |
+
+The Sales worksheet intentionally contains data quality issues to provide practical experience in Power Query.
+
+The original datasets should remain unchanged throughout the project.
+
+## 6. Project Workflow
+
+### Stage 01: Import Data
+
+Import the three Excel workbooks and identify the four source tables.
+
+### Stage 02: Data Preparation
+
+Clean and transform the Sales worksheet using Power Query.
+
+Address blank rows, duplicate records, inconsistent values, unnecessary spaces, missing values and incorrect data types.
+
+### Stage 03: Data Modeling
+
+Create relationships between the Sales, Products, Stores and Customers tables.
+
+Establish an analytical model that supports accurate calculations and effective filtering.
+
+### Stage 04: DAX Calculations
+
+Develop seven essential business measures:
+
+1. Total Sales
+2. Total Cost
+3. Gross Profit
+4. Profit Margin
+5. Total Orders
+6. Units Sold
+7. Average Order Value
+
+### Stage 05: Data Visualization
+
+Develop three interactive Power BI report pages:
+
+1. Executive Sales Overview
+2. Product and Category Analysis
+3. Regional and Customer Insights
+
+### Stage 06: Page Navigation
+
+Create a professional navigation menu, interactive slicers and a consistent visual identity across all report pages.
+
+### Stage 07: Testing and Validation
+
+Validate calculations, relationships, data quality, visual interactions and report navigation.
+
+Save and prepare the completed Power BI report for community distribution.
+
+## 7. Dashboard Pages
+
+### Page 1: Executive Sales Overview
+
+Provides senior management with an overview of sales, costs, profitability, monthly trends and sales channel performance.
+
+### Page 2: Product and Category Analysis
+
+Examines product performance, category profitability, quantities sold and product comparisons.
+
+### Page 3: Regional and Customer Insights
+
+Analyzes store performance, regional sales patterns, customer segments and purchasing behavior.
+
+Dashboard preview images will be added following project completion.
+
+## 8. Project Resources
+
+| Resource | Availability |
+| --- | --- |
+| [Original Datasets](data/) | Available |
+| [Project Documentation](documentation/) | In development |
+| [Power BI Report](powerbi/) | In development |
+| [Dashboard Previews](images/) | In development |
+| [Video Tutorial](videos/) | Coming soon |
+
+## 9. Complete Video Tutorial
+
+A comprehensive practical video tutorial covering all seven project stages will be published on the KAYPOWERHUB YouTube channel.
+
+The video will include individual chapters to allow learners to navigate directly to specific technical topics.
+
+**YouTube Channel:** https://www.youtube.com/@KAYPOWERHUB
+
+The complete video link and chapter timestamps will be added after publication.
+
+## 10. Getting Started
+
+1. Download the three original Excel datasets.
+2. Install or open Microsoft Power BI Desktop.
+3. Review the project business scenario.
+4. Import the datasets into Power BI.
+5. Follow the project documentation and video tutorial.
+6. Develop your own analytical report.
+7. Validate your results against the completed solution when available.
+
+## 11. Community Contributions
+
+This project encourages collaboration and knowledge sharing within the Microsoft Power BI community.
+
+You are welcome to:
+
+* Ask technical questions using GitHub Issues.
+* Suggest improvements to the project.
+* Share your own dashboard designs.
+* Report errors or technical challenges.
+* Fork the repository and explore alternative solutions.
+* Share your experience and learning outcomes.
+
+If this project helps you develop your Power BI skills, consider giving the repository a star and sharing it with others.
+
+## 12. About the Author
+
+**Assoc. Prof. Dr. Khashayar Yazdani**
+
+**Microsoft Certified Trainer (MCT)**
+
+Educator, researcher and trainer focusing on Business Intelligence, Microsoft Power BI, Business Analytics, Artificial Intelligence and Digital Transformation.
+
+Through KAYPOWERHUB, this initiative aims to make practical analytics knowledge accessible to students, professionals and the wider technical community.
+
+### Connect with the Author
+
+* LinkedIn: https://www.linkedin.com/in/khashayary/
+* YouTube: https://www.youtube.com/@KAYPOWERHUB
+* GitHub: https://github.com/khashayaryazdani
+
+## 13. License and Disclaimer
+
+This project uses a fictional business scenario and datasets intended for educational and demonstration purposes.
+
+The original project materials are distributed under the license included in this repository, subject to applicable third party rights.
+
+Microsoft Power BI, Microsoft Excel and related trademarks belong to their respective owners.
+
+This is an independent community learning project and is not an official Microsoft product or publication.
+
+<div align="center">
+
+### Learn. Build. Share. Empower.
+
+**KAYPOWERHUB**
+
+Empowering the Community Through Data and Technology
+
+Copyright 2026 Khashayar Yazdani
+
+</div>
