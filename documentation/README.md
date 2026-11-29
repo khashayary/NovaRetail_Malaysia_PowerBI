@@ -17,3 +17,23 @@ Detailed Power Query, DAX and report development guides will be added during tec
 [Main project README](../README.md) | [Source data](../data/) | [Video tutorial resources](../videos/)
 
 **Author:** Khashayar Yazdani, MCT
+
+## Technical Implementation Guides
+
+| Stage | Technical Guide |
+| --- | --- |
+| 01 | [Data Import](06_Data_Import.md) |
+| 02 | [Power Query Data Preparation](07_Power_Query.md) |
+| 03 | [Data Modeling](08_Data_Modeling.md) |
+| 04 | [DAX Calculations](09_DAX_Calculations.md) |
+| 05 | [Data Visualization](10_Data_Visualization.md) |
+| 06 | [Page Navigation](11_Page_Navigation.md) |
+| 07 | [Testing and Validation](12_Testing_and_Validation.md) |
+
+These technical guides provide practical instructions
+for developing the complete NovaRetail Malaysia
+Power BI solution.
+
+The guides include Power Query M code, DAX formulas,
+data modeling specifications, report visualization
+requirements and expected validation results.
