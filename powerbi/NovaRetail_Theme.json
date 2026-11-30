@@ -1,0 +1,30 @@
+{
+  "name": "NovaRetail Malaysia",
+  "dataColors": [
+    "#092543",
+    "#F5A623"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#263238",
+  "tableAccent": "#F5A623",
+  "firstLevelElements": "#263238",
+  "secondaryBackground": "#F2F4F7",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#263238"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#263238"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#263238"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#263238"
+    }
+  }
+}
