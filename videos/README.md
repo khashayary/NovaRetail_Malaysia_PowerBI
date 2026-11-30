@@ -2,7 +2,7 @@
 
 ## Watch the Complete Power BI Project
 
-[Watch on YouTube](INSERT_VIDEO_URL_HERE)
+[Watch on YouTube](https://www.youtube.com/watch?v=7F98ogNSPX4)
 
 ## Tutorial Overview
 
