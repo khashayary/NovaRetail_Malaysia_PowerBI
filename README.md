@@ -135,15 +135,45 @@ Save and prepare the completed Power BI report for community distribution.
 
 Provides senior management with an overview of sales, costs, profitability, monthly trends and sales channel performance.
 
+![Executive Sales Overview](images/01_Executive_Sales_Overview.png)
+
 ### Page 2: Product and Category Analysis
 
 Examines product performance, category profitability, quantities sold and product comparisons.
 
+![Product and Category Analysis](images/02_Product_Category_Analysis.png)
+
 ### Page 3: Regional and Customer Insights
+
+![Regional and Customer Insights](images/03_Regional_Customer_Insights.png)
 
 Analyzes store performance, regional sales patterns, customer segments and purchasing behavior.
 
 Dashboard preview images will be added following project completion.
+
+## Data Model
+
+The NovaRetail Malaysia solution uses a star schema
+with a central Sales fact table and four dimension
+tables: Products, Stores, Customers and Date.
+
+![NovaRetail Data Model](images/04_Data_Model.png)
+
+## Download the Completed Power BI Solution
+
+[Download Power BI Report](powerbi/NovaRetail_Malaysia_PowerBI.pbix)
+
+[Download Power BI Theme](powerbi/NovaRetail_Theme.json)
+
+To refresh the report on your computer:
+
+1. Download the original Excel datasets.
+2. Open the completed PBIX file.
+3. Select Transform Data.
+4. Open Manage Parameters.
+5. Update the DataFolder parameter.
+6. Select Close & Apply.
+7. Refresh the report.
 
 ## Project Documentation and Learning Resources
 
@@ -165,8 +195,8 @@ These resources are freely available to the Power BI community.
 | --- | --- |
 | [Original Datasets](data/) | Available |
 | [Project Documentation](documentation/) | Available |
-| [Power BI Report](powerbi/) | In development |
-| [Dashboard Previews](images/) | In development |
+| [Power BI Report](powerbi/) | Available |
+| [Dashboard Previews](images/) | Available |
 | [Video Tutorial](videos/) | Coming soon |
 
 ## 9. Complete Video Tutorial
