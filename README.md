@@ -111,6 +111,14 @@ Develop seven essential business measures:
 6. Units Sold
 7. Average Order Value
 
+### Additional Time Intelligence Measures
+
+8. Sales YTD
+9. Sales Previous Month
+10. Sales MoM %
+
+[View the Complete DAX Calculation Guide](documentation/09_DAX_Calculations.md)
+
 ### Stage 05: Data Visualization
 
 Develop three interactive Power BI report pages:
@@ -148,8 +156,6 @@ Examines product performance, category profitability, quantities sold and produc
 ![Regional and Customer Insights](images/03_Regional_Customer_Insights.png)
 
 Analyzes store performance, regional sales patterns, customer segments and purchasing behavior.
-
-Dashboard preview images will be added following project completion.
 
 ## Data Model
 
@@ -191,23 +197,44 @@ These resources are freely available to the Power BI community.
 
 ## 8. Project Resources
 
+## 8. Project Resources
+
 | Resource | Availability |
 | --- | --- |
 | [Original Datasets](data/) | Available |
 | [Project Documentation](documentation/) | Available |
 | [Power BI Report](powerbi/) | Available |
 | [Dashboard Previews](images/) | Available |
-| [Video Tutorial](videos/) | Coming soon |
+| [Video Tutorial](videos/) | Available |
 
 ## 9. Complete Video Tutorial
 
-A comprehensive practical video tutorial covering all seven project stages will be published on the KAYPOWERHUB YouTube channel.
+The complete NovaRetail Malaysia Power BI tutorial
+is available on the KAYPOWERHUB YouTube channel.
 
-The video will include individual chapters to allow learners to navigate directly to specific technical topics.
+This practical tutorial demonstrates all seven
+stages of the project, from raw Excel datasets
+to a complete interactive Power BI solution.
 
-**YouTube Channel:** https://www.youtube.com/@KAYPOWERHUB
+[![Watch the Complete Power BI Tutorial](images/05_YouTube_Cover.png)](https://www.youtube.com/watch?v=7F98ogNSPX4)
 
-[Watch on YouTube](https://www.youtube.com/watch?v=7F98ogNSPX4)
+### Watch the Tutorial
+
+https://www.youtube.com/watch?v=7F98ogNSPX4
+
+### Learning Resources
+
+[Original Excel Datasets](data/)
+
+[Complete Technical Documentation](documentation/)
+
+[Download the Power BI Report](powerbi/NovaRetail_Malaysia_PowerBI.pbix)
+
+[Video Chapters](videos/)
+
+### Subscribe to KAYPOWERHUB
+
+https://www.youtube.com/@KAYPOWERHUB
 
 ## 10. Getting Started
 
