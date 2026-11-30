@@ -15,7 +15,7 @@
 ![DAX](https://img.shields.io/badge/DAX-Data%20Analytics-0078D4)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-blue)
 ![Access](https://img.shields.io/badge/Access-Free-brightgreen)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 **Developed by Khashayar Yazdani, MCT**
 
