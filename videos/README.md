@@ -1,7 +1,29 @@
-# YouTube Tutorial
+# NovaRetail Malaysia Complete Video Tutorial
 
-A complete video tutorial covering all seven stages of the NovaRetail Malaysia project will be published on KAYPOWERHUB.
+## Watch the Complete Power BI Project
 
-Channel: https://www.youtube.com/@KAYPOWERHUB
+[Watch on YouTube](INSERT_VIDEO_URL_HERE)
 
-The tutorial link and chapter timestamps will be added after publication.
+## Tutorial Overview
+
+This comprehensive practical tutorial demonstrates
+all seven stages of the NovaRetail Malaysia Power BI
+Business Intelligence Project.
+
+## Video Chapters
+
+Insert the final YouTube chapter timestamps here.
+
+## Instructor
+
+Khashayar Yazdani, MCT
+
+KAYPOWERHUB | Power BI Community Projects | Project 01
+
+## Project Resources
+
+[Original Datasets](../data/)
+
+[Technical Documentation](../documentation/)
+
+[Completed Power BI Report](../powerbi/)
