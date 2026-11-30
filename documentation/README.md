@@ -12,8 +12,7 @@ Start with the business scenario and follow the documents in sequence.
 | [04. Project Workflow](04_Project_Workflow.md) | Seven technical stages and deliverables |
 | [05. Learner Activity](05_Learner_Activity.md) | Independent exercise and suggested self assessment |
 
-Detailed Power Query, DAX and report development guides will be added during technical implementation.
-
+The complete technical implementation guides are available below, including detailed Power Query transformations, data modeling instructions, DAX calculations, report development and technical validation.
 [Main project README](../README.md) | [Source data](../data/) | [Video tutorial resources](../videos/)
 
 **Author:** Khashayar Yazdani, MCT
