@@ -207,7 +207,7 @@ The video will include individual chapters to allow learners to navigate directl
 
 **YouTube Channel:** https://www.youtube.com/@KAYPOWERHUB
 
-The complete video link and chapter timestamps will be added after publication.
+[Watch on YouTube](https://www.youtube.com/watch?v=7F98ogNSPX4)
 
 ## 10. Getting Started
 
